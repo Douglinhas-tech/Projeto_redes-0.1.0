@@ -1,0 +1,121 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Server1.2/1.0.0": {
+        "dependencies": {
+          "Google.Protobuf": "3.34.0",
+          "JoltPhysicsSharp": "2.20.1"
+        },
+        "runtime": {
+          "Server1.2.dll": {}
+        }
+      },
+      "Google.Protobuf/3.34.0": {
+        "runtime": {
+          "lib/net5.0/Google.Protobuf.dll": {
+            "assemblyVersion": "3.34.0.0",
+            "fileVersion": "3.34.0.0"
+          }
+        }
+      },
+      "JoltPhysics.Native/1.0.9": {
+        "runtimeTargets": {
+          "runtimes/android-arm/native/libjoltc.so": {
+            "rid": "android-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/android-arm64/native/libjoltc.so": {
+            "rid": "android-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/android-x64/native/libjoltc.so": {
+            "rid": "android-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libjoltc.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libjoltc.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx/native/libjoltc.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/joltc.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/joltc_double.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/joltc.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/joltc_double.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "JoltPhysicsSharp/2.20.1": {
+        "dependencies": {
+          "JoltPhysics.Native": "1.0.9"
+        },
+        "runtime": {
+          "lib/net10.0/JoltPhysicsSharp.dll": {
+            "assemblyVersion": "2.20.1.0",
+            "fileVersion": "2.20.1.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Server1.2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Google.Protobuf/3.34.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a5US9akiNczS5kC7qBqYqJmnxHVQDITZD6GRRbwGHk/oa17EwOGE3PHIWFVeHTqCctq8mVjLSelwsxCkYYBinA==",
+      "path": "google.protobuf/3.34.0",
+      "hashPath": "google.protobuf.3.34.0.nupkg.sha512"
+    },
+    "JoltPhysics.Native/1.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dQvX+zPXnrCBVJhWZLFF08AxdrPwge9bMjt17J3C3q2IdvuU4mDxV2KpNpiEjq43yZ5KaP5kZrQ2vFbFRNQw+Q==",
+      "path": "joltphysics.native/1.0.9",
+      "hashPath": "joltphysics.native.1.0.9.nupkg.sha512"
+    },
+    "JoltPhysicsSharp/2.20.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H2lTymXbkXxbcrB5u0b9yyZ8FeAD42np1JkNaBbtH4hKyqmmYjVzNexbW1rrFazUJjaVGg0VJ8tecmNmNTBdxQ==",
+      "path": "joltphysicssharp/2.20.1",
+      "hashPath": "joltphysicssharp.2.20.1.nupkg.sha512"
+    }
+  }
+}

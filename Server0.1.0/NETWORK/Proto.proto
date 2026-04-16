@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+enum PacketType {
+    JOIN_REQUEST = 0;
+    WELCOME = 1;      // Resposta do servidor para o player local
+    SNAPSHOT = 2;     // Dados dos vizinhos
+    PLAYER_INPUT = 3;
+}
+
+message Packet {
+    PacketType type = 1;
+    uint64 tick = 2;
+    uint32 player_id = 3; 
+
+    // Dados específicos para cada tipo de pacote
+    uint64 LastProcessedInputTick = 4;
+    PlayerInput input = 5;
+    WelcomeData welcome = 6;      // Preenchido apenas no tipo WELCOME
+    
+    // Dados de Snapshot (os "outros")
+    repeated PlayerData players_enter = 7;
+    repeated PlayerData players_stay = 8;
+    repeated uint32 players_leave = 9;
+}
+
+message WelcomeData {
+    uint32 id = 1;
+    string name = 2;
+    float spawn_x = 3;
+    float spawn_y = 4;
+    float spawn_z = 5;
+}
+
+message PlayerData {
+    uint32 id = 1;
+    float pos_x = 2;
+    float pos_y = 3;
+    float pos_z = 4;
+    float rot_y = 5;
+    string name = 6;
+}
+
+message PlayerInput {
+    uint64 tick = 1;
+    float move_x = 2;
+    float move_z = 3;
+    float mouse_yaw = 4;
+    bool jump = 5;
+}
